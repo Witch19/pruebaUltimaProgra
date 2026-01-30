@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "AdmisionU",
+    "slug": "admision-u",
+    "version": "1.0.0",
+    "scheme": "admision-u", 
+    "newArchEnabled": true,
+    "ios": { "supportsTablet": true },
+    "web": { "bundler": "metro" }
+  }
+}
